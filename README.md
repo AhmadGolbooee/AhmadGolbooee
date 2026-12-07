@@ -4,6 +4,15 @@ Developer based in **Isfahan, Iran**. I build full-stack web applications,
 machine-learning services, and physics simulations — with a bias toward
 well-tested cores and zero unnecessary dependencies.
 
+## 🧠 About me
+
+Curious by nature, with broad general knowledge across many fields. I want the
+**thread** of everything I touch — and the leads that lead to it — until the
+whole picture clicks. Following those clues is why I learn **very fast**.
+
+I'm especially drawn to **automation**: bots, agents, and anything that turns
+repetitive work into a one-liner.
+
 ## 🧭 Portfolio
 
 | Project | What it is |
